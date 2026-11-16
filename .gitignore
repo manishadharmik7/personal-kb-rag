@@ -13,3 +13,6 @@ wheels/
 .env
 .env.*
 !.env.example
+
+# Personal documents - never commit
+data/pdf/manisha_resume.pdf
